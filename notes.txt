@@ -1,0 +1,57 @@
+ Git hub for dev ops
+git & git hub
+Git is a tool -Vcs – version control system -  ( there should be a record of time, author(whodidit), commit(proof), data), , to edit , and be able to edit new or previous version of code, record changes I maintaining code mange version ,, control
+so, GIT is a version control system  that Is used in industry that maintain the source code and records of your code and  its version
+git --version
+git  version 2.55.0
+-repository - 
+--------------------
+git hub is a platform, - jis ka background fundamentals of git are included, everything that you can do on git, just with a beautifull platform, 
+same with git lab, and some others tools as well,
+----source code management-(scm)-----
+---------------------------
+diff between file system and vcs
+file system- you cant recover deleted files
+vcs- you have a option to recover deleted files or roll back to a version
+---------------------=
+git init- is a basic cmd to initialize an empty  git vcs repository
+=----------------------------
+3- stages
+untracked|staged|tracked
+untracked- when file is in file system for vcs it is untracked
+tracked-when file is git vcs its tracked
+staged- a place where you  decide weather you want it(file) in git vcs or leave it in file system
+
+-----------------------------------------
+git add filename- is a command to add the file in git vcs 
+file is in staged 
+now u can decide 
+and to leave it in file system you can use the cmd below
+git rm –cached file name
+
+-now if you want to move it to tracked stage
+git commit -m “message, what ever your message is”
+e.g. git commit -m “added testing files”  ?
+now if you delete it you still have option to recover it with
+git restore filename
+
+-----------------------------------------
+push all changes to git hub
+
+-copy cmd from git hub (first line)
+paste in local- run
+check with command given below
+git remote -v
+
+- then 
+ cmd from git   hub to push which is
+git push -u main
+git push -u master
+but before running  these commands you might have to do settings on git hub to give access = and stuff, go to settings in git hub(profile settings) and the developer settings – personal access tokens – classic-generate new-classic -- set a note if you want set days (expiration of token) – check box in repo- generate token
+
+
+what is main here- when is create a repository on git hub its(branch’s0 name is main
+and in local (git status) – the folder/repsitory -branch name is master
+
+
+
